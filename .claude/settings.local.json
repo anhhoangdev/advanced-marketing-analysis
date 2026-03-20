@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(find /home/anhhoangdev/projects/advanced-marketing-analysis -name *.py -o -name *.ipynb -o -name *.md)",
+      "Bash(pip install:*)",
+      "Bash(jupytext --to notebook notebooks/00_setup_check.py)",
+      "Bash(python3 -m pip install jupytext --quiet)",
+      "Bash(python3 -m jupytext --to notebook notebooks/00_setup_check.py)",
+      "Read(//usr/local/bin/**)",
+      "Read(//home/anhhoangdev/.local/bin/**)",
+      "Bash(echo \"PATH: $PATH\")",
+      "Bash(/usr/bin/python3 /tmp/py_to_ipynb.py notebooks/00_setup_check.py notebooks/00_setup_check.ipynb)"
+    ]
+  }
+}
